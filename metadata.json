@@ -1,0 +1,5 @@
+{
+  "name": "PDF Chat RAG",
+  "description": "A professional RAG-based application to chat with your PDF documents using Gemini AI.",
+  "requestFramePermissions": []
+}
